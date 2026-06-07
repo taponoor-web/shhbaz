@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    
+    <!-- Google tag (gtag.js) - كود التتبع -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16586800443"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-16586800443');
+    </script>
+
+    <!-- Event snippet for نقرة صادرة إلى الخارج conversion page -->
+    <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-16586800443/T11HCKXEyrocELv6meU9',
+          'event_callback': callback
+      });
+      return false;
+    }
+    </script>
+
+    <!-- دالة معالجة مكالمات الهاتف مع تتبع التحويل ودعم اللمس -->
+    <script>
+    function makePhoneCall(phoneNumber) {
+      var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+      if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
+        if (cleanNumber.startsWith('965')) {
+          cleanNumber = '+' + cleanNumber;
+        } else {
+          cleanNumber = '+965' + cleanNumber;
+        }
+      }
+      var telUrl = 'tel:' + cleanNumber;
+      
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(telUrl);
+      }
+      
+      setTimeout(function() {
+        window.location.href = telUrl;
+      }, 100);
+      
+      return false;
+    }
+
+    // دالة معالجة روابط واتساب مع تتبع التحويل
+    function trackWhatsAppClick(url) {
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(url);
+      }
+      setTimeout(function() {
+        window.open(url, '_blank');
+      }, 100);
+      return false;
+    }
+    </script>
+
+    <!-- بيانات منظمة لتحسين SEO (فني شترات ألمنيوم) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "فني شترات ألمنيوم محترف بالكويت - تركيب وتصليح جميع أنواع الشترات",
+        "description": "أفضل فني شترات في الكويت - تركيب وتصليح شترات المنيوم - ابواب المنيوم - درايش - بيبان المنيوم - خدمة منزلية فورية - ضمان على العمل",
+        "telephone": "+96555710328",
+        "areaServed": "Kuwait",
+        "serviceType": "فني شترات, تصليح شترات, تركيب شترات, فني المنيوم شتر, ابواب المنيوم, درايش المنيوم",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "Kuwait"
+        },
+        "openingHours": "Mo-Su 08:00-22:00"
+    }
+    </script>
+
+    <title>فني شترات الكويت | تركيب وتصليح شترات المنيوم | 55710328</title>
+    <meta name="description" content="✅ فني شترات متخصص في تركيب وتصليح جميع أنواع الشترات - شترات المنيوم - ابواب المنيوم - درايش - بيبان المنيوم - خدمة سريعة في جميع مناطق الكويت - اتصل 55710328">
+    <meta name="keywords" content="فني شترات, تصليح شترات, تركيب شترات, شترات المنيوم, فني المنيوم شتر, ابواب المنيوم, درايش المنيوم, بيبان المنيوم, فني شترات الكويت">
+    <meta name="location" content="Kuwait">
+
+    <!-- تحسين الخطوط والأداء -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-blue: #2C3E50;
+            --dark-blue: #1A252F;
+            --light-blue: #ECF0F1;
+            --accent-silver: #BDC3C7;
+            --accent-aluminum: #7F8C8D;
+            --clean-white: #FFFFFF;
+            --soft-gray: #F8F9FA;
+            --text-dark: #2C3E50;
+            --call-blue: #3498DB;
+            --highlight-gold: #F39C12;
+            --success-green: #27AE60;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        body {
+            background: var(--soft-gray);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        
+        .scrolling-banner {
+            background: var(--dark-blue);
+            color: white;
+            padding: 12px 0;
+            overflow: hidden;
+            font-weight: 700;
+            font-size: 0.9rem;
+            border-bottom: 2px solid var(--highlight-gold);
+        }
+        
+        .scrolling-content {
+            display: inline-block;
+            white-space: nowrap;
+            animation: scroll 20s linear infinite;
+            padding-left: 100%;
+        }
+        
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+        
+        .navbar {
+            background: var(--primary-blue);
+            color: white;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            color: var(--highlight-gold);
+            font-weight: 900;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+        
+        .phone-display {
+            color: var(--highlight-gold);
+            font-weight: 700;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+            transition: transform 0.2s;
+            background: rgba(255,255,255,0.15);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+        }
+        
+        .phone-display:hover {
+            transform: scale(1.05);
+            background: rgba(255,255,255,0.25);
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #2C3E50, #1A252F);
+            color: white;
+            padding: 6rem 2rem 8rem;
+            text-align: center;
+            min-height: 65vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(26, 37, 47, 0.88);
+        }
+        
+        .hero h1, .hero p, .hero-buttons {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 900;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            color: #D5DBDB;
+            font-weight: 500;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .hero-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 0.9rem 1.8rem;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s;
+            background: var(--call-blue);
+            font-size: 1.1rem;
+            box-shadow: 0 4px 15px rgba(52, 152, 219, 0.4);
+            will-change: transform;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .hero-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+        
+        .secondary-btn {
+            background: var(--success-green);
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-btn {
+            background: #25D366;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .services {
+            padding: 5rem 2rem;
+            background: var(--soft-gray);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--primary-blue);
+            font-size: 2rem;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--call-blue);
+            margin: 0.5rem auto 0;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            border-top: 4px solid var(--call-blue);
+            will-change: transform;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--call-blue);
+            margin-bottom: 1rem;
+        }
+        
+        .service-list {
+            padding-right: 20px;
+            line-height: 1.9;
+            font-size: 1rem;
+        }
+        
+        .service-list li {
+            margin-bottom: 0.8rem;
+            position: relative;
+            padding-right: 30px;
+        }
+        
+        .service-list li::before {
+            content: "✓";
+            color: var(--success-green);
+            font-weight: bold;
+            position: absolute;
+            right: 0;
+        }
+        
+        .floating-btns {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            display: flex;
+            flex-direction: column;
+            z-index: 1000;
+            gap: 1rem;
+        }
+        
+        .floating-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1.1rem 2rem;
+            border-radius: 50px;
+            color: white;
+            background: var(--call-blue);
+            text-decoration: none;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(52, 152, 219, 0.4);
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .floating-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        .floating-secondary {
+            background: var(--success-green);
+        }
+        
+        .floating-whatsapp {
+            background: #25D366;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+        
+        .why-us {
+            padding: 5rem 2rem;
+            background: white;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 3rem auto 0;
+        }
+        
+        .feature-item {
+            text-align: center;
+            padding: 1.5rem;
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--call-blue);
+            margin-bottom: 1rem;
+        }
+        
+        .simple-footer {
+            background: var(--primary-blue);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        
+        .simple-footer p {
+            margin: 0.5rem 0;
+            color: #D5DBDB;
+        }
+        
+        .footer-phone {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .footer-phone:hover {
+            transform: scale(1.05);
+            color: var(--highlight-gold);
+        }
+        
+        .search-tags {
+            background-color: #f8f9fa;
+            padding: 25px;
+            text-align: center;
+            margin-top: 30px;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .service-tag {
+            background: linear-gradient(135deg, #2C3E50 0%, #3498DB 100%);
+            padding: 10px 20px;
+            border-radius: 30px;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            border: 2px solid #F39C12;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+            cursor: default;
+            transition: transform 0.2s;
+        }
+        
+        .service-tag:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .types-section {
+            padding: 5rem 2rem;
+            background: linear-gradient(to bottom, var(--soft-gray), white);
+        }
+        
+        .types-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .type-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            border-bottom: 3px solid var(--call-blue);
+        }
+        
+        .type-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .packages {
+            padding: 5rem 2rem;
+            background: var(--soft-gray);
+        }
+        
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .package-card {
+            background: white;
+            padding: 2.5rem 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s;
+            border-top: 4px solid var(--call-blue);
+        }
+        
+        .package-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .package-title {
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 1.5rem;
+        }
+        
+        .package-price {
+            font-size: 1.3rem;
+            color: var(--call-blue);
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+        }
+        
+        .package-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+        
+        .package-features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .package-btn {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background: var(--call-blue);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .package-btn:hover {
+            background: var(--primary-blue);
+            transform: scale(1.05);
+        }
+        
+        .testimonials {
+            padding: 5rem 2rem;
+            background: white;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .testimonial-card {
+            background: var(--soft-gray);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+        
+        .testimonial-author {
+            font-weight: bold;
+            color: var(--call-blue);
+        }
+        
+        .contact-form {
+            padding: 5rem 2rem;
+            background: var(--soft-gray);
+        }
+        
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        
+        .form-group textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            background: var(--call-blue);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+        
+        .submit-btn:hover {
+            background: var(--primary-blue);
+            transform: scale(1.02);
+        }
+        
+        .hours-badge {
+            background: var(--success-green);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 1rem;
+            animation: pulse 2s infinite;
+        }
+        
+        .contact-info {
+            background: #ECF0F1;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                padding: 5rem 1rem 6rem;
+                min-height: 55vh;
+            }
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            .services, .packages, .why-us, .testimonials, .contact-form, .types-section {
+                padding: 3rem 1rem;
+            }
+            .floating-btns {
+                bottom: 1rem;
+                right: 1rem;
+            }
+            .floating-btn {
+                padding: 0.9rem 1.5rem;
+                font-size: 0.9rem;
+            }
+            .navbar {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            .logo {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="scrolling-banner">
+        <div class="scrolling-content">
+            🪟 فني المنيوم شتر باكستاني محترف - تركيب وتصليح جميع انواع شترات - ابواب المنيوم - درايش - بيبان المنيوم - خدمة سريعة - اتصل: 55710328 | ضمان على العمل
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">🪟 فني شترات ألمنيوم محترف - تركيب وتصليح الشترات بالكويت</div>
+        <div class="phone-display" onclick="makePhoneCall('55710328')">
+            <i class="fas fa-phone"></i> 55710328
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hours-badge">
+            <i class="fas fa-tools"></i> خدمة منزلية فورية - فني باكستاني محترف - ضمان على التركيب والصيانة - كشف مجاني
+        </div>
+        <h1>🪟 فني شترات الكويت | تركيب وتصليح شترات المنيوم | اتصل 55710328</h1>
+        <p>فني المنيوم شتر محترف - تركيب جميع أنواع الشترات - تصليح الشترات المعطلة - ابواب المنيوم - درايش المنيوم - بيبان المنيوم - خدمة سريعة في جميع مناطق الكويت.</p>
+        <div class="hero-buttons">
+            <button class="hero-btn secondary-btn" onclick="makePhoneCall('55710328')">
+                <i class="fas fa-phone-volume"></i>
+                اطلب الان (كشف مجاني)
+            </button>
+            <button class="hero-btn whatsapp-btn" onclick="trackWhatsAppClick('https://wa.me/96555710328')">
+                <i class="fab fa-whatsapp"></i>
+                واتساب فوري
+            </button>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2 class="section-title">خدماتنا المتخصصة في تركيب وتصليح الشترات والألمنيوم</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-sliders-h service-icon"></i>
+                <h3>تركيب وتصليح الشترات</h3>
+                <ul class="service-list">
+                    <li>تركيب جميع أنواع شترات الألمنيوم (شترات منازل - محلات - مكاتب)</li>
+                    <li>تصليح الشترات العالقة أو التالفة</li>
+                    <li>تبديل القطع المكسورة (شرائح - مفصلات - سكك)</li>
+                    <li>صيانة نظام السحب والإغلاق للشترات</li>
+                    <li>فني شترات محترف بأحدث المعدات</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-door-open service-icon"></i>
+                <h3>تركيب ابواب المنيوم ودرايش</h3>
+                <ul class="service-list">
+                    <li>تركيب ابواب المنيوم للمنازل والفلل والمحلات</li>
+                    <li>تنفيذ درايش المنيوم بأشكال عصرية وجذابة</li>
+                    <li>تركيب بيبان المنيوم (أبواب خارجية وداخلية)</li>
+                    <li>تغيير الاكسسوارات والهياكل التالفة</li>
+                    <li>تصميم حسب رغبة العميل بأعلى جودة</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-hammer service-icon"></i>
+                <h3>صيانة شترات وأعمال ألمنيوم</h3>
+                <ul class="service-list">
+                    <li>صيانة دورية لشترات الألمنيوم</li>
+                    <li>معالجة مشاكل الانزلاق والتصاق الشترات</li>
+                    <li>تبديل اليايات والمحاور التالفة</li>
+                    <li>إعادة تأهيل الشترات القديمة</li>
+                    <li>فني باكستاني خبرة واسعة في أعمال الألمنيوم</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="types-section">
+        <h2 class="section-title">جميع مشاكل الشترات التي نصلحها</h2>
+        <div class="types-grid">
+            <div class="type-item"><h3>شتر عالق لا يفتح</h3><p>إصلاح نظام السحب والقفل</p></div>
+            <div class="type-item"><h3>شتر مكسور الشرائح</h3><p>تبديل الشرائح التالفة</p></div>
+            <div class="type-item"><h3>صعوبة في الإغلاق</h3><p>تنظيف وتزييت السكك والمفصلات</p></div>
+            <div class="type-item"><h3>مفصلات وأيد تالفة</h3><p>تبديل الاكسسوارات بأصلية</p></div>
+            <div class="type-item"><h3>شتر غير متوازن</h3><p>ضبط اليايات والمحاور</p></div>
+            <div class="type-item"><h3>تركيب شتر جديد</h3><p>قياس وتركيب احترافي بأسرع وقت</p></div>
+        </div>
+    </section>
+
+    <section class="why-us">
+        <h2 class="section-title">لماذا تختار فني شترات الألمنيوم المحترف؟</h2>
+        <div class="features">
+            <div class="feature-item"><i class="fas fa-user-check feature-icon"></i><h3>فني باكستاني محترف</h3><p>خبرة واسعة في تركيب وتصليح الشترات والألمنيوم</p></div>
+            <div class="feature-item"><i class="fas fa-home feature-icon"></i><h3>خدمة منزلية</h3><p>نأتي إليك أينما كنت في جميع مناطق الكويت</p></div>
+            <div class="feature-item"><i class="fas fa-shield-alt feature-icon"></i><h3>ضمان على العمل</h3><p>ضمان شامل على التركيب والتصليح وقطع الغيار</p></div>
+            <div class="feature-item"><i class="fas fa-bolt feature-icon"></i><h3>إنجاز سريع</h3><p>تنفيذ أغلب الأعمال خلال زيارة واحدة</p></div>
+        </div>
+    </section>
+
+    <section class="packages">
+        <h2 class="section-title">باقات تركيب وتصليح الشترات - أسعار تنافسية</h2>
+        <div class="packages-grid">
+            <div class="package-card">
+                <h3 class="package-title">باقة تصليح الشترات</h3>
+                <div class="package-price">أسعار اقتصادية</div>
+                <ul class="package-features">
+                    <li>فحص كامل للشتر مجاني</li>
+                    <li>إصلاح أعطال الانغلاق والسحب</li>
+                    <li>تغيير القطع التالفة (سكك - مفصلات)</li>
+                    <li>ضمان 3 أشهر على القطع المبدلة</li>
+                    <li>خدمة سريعة خلال 24 ساعة</li>
+                </ul>
+                <button class="package-btn" onclick="makePhoneCall('55710328')">طلب خدمة فورية</button>
+            </div>
+            <div class="package-card">
+                <h3 class="package-title">باقة تركيب شترات جديدة</h3>
+                <div class="package-price">خصم خاص</div>
+                <ul class="package-features">
+                    <li>قياس وتركيب شترات المنيوم بدقة</li>
+                    <li>توفير جميع أنواع الشترات حسب الطلب</li>
+                    <li>تركيب ابواب ودرايش المنيوم</li>
+                    <li>ضمان 6 أشهر على التركيب</li>
+                    <li>فني متخصص بأحدث الأدوات</li>
+                </ul>
+                <button class="package-btn" onclick="makePhoneCall('55710328')">طلب خدمة فورية</button>
+            </div>
+            <div class="package-card">
+                <h3 class="package-title">باقة الصيانة الدورية للشترات</h3>
+                <div class="package-price">عروض سنوية</div>
+                <ul class="package-features">
+                    <li>فحص شامل لجميع الشترات</li>
+                    <li>تنظيف وتزييت الأجزاء المتحركة</li>
+                    <li>ضبط شد اليايات والمحاور</li>
+                    <li>تغيير القطع المهترئة</li>
+                    <li>خصم 20% على خدمات الصيانة المتعددة</li>
+                </ul>
+                <button class="package-btn" onclick="makePhoneCall('55710328')">طلب خدمة فورية</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2 class="section-title">آراء عملائنا الكرام</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card"><p class="testimonial-text">"فني شترات محترف جداً، ركب لي شتر المنيوم في المحل بجودة عالية وسرعة. أنصح به وبشدة، السعر مناسب والخدمة ممتازة."</p><p class="testimonial-author">- أبو عبدالله - حولي</p></div>
+            <div class="testimonial-card"><p class="testimonial-text">"كان عندي مشكلة بشتر البيت عالق، اتصلت على الرقم 55710328 وجاء الفني على طول، صلحه في نصف ساعة. شكراً على الاحترافية."</p><p class="testimonial-author">- أم محمد - الفروانية</p></div>
+            <div class="testimonial-card"><p class="testimonial-text">"فني باكستاني متميز، ركب درايش المنيوم للبيت وابواب خارجية. شغل نظيف جداً وأنصح الجميع بالتعامل معه."</p><p class="testimonial-author">- يوسف - الجهراء</p></div>
+        </div>
+    </section>
+
+    <section class="contact-form" id="contact">
+        <h2 class="section-title">اطلب فني شترات فوري أو تركيب ألمنيوم الآن</h2>
+        <div class="form-container">
+            <form id="contactForm">
+                <div class="form-group"><label for="name">الاسم الكامل</label><input type="text" id="name" name="name" required></div>
+                <div class="form-group"><label for="phone">رقم الهاتف</label><input type="tel" id="phone" name="phone" required></div>
+                <div class="form-group"><label for="area">المنطقة بالكويت</label><input type="text" id="area" name="area" required></div>
+                <div class="form-group"><label for="service">نوع الخدمة المطلوبة</label>
+                    <select id="service" name="service" required>
+                        <option value="">اختر الخدمة</option>
+                        <option value="فني شترات">فني شترات (تصليح)</option>
+                        <option value="تركيب شترات">تركيب شترات جديدة</option>
+                        <option value="تركيب ابواب المنيوم">تركيب ابواب المنيوم</option>
+                        <option value="تركيب درايش المنيوم">تركيب درايش المنيوم</option>
+                        <option value="صيانة شترات">صيانة شترات</option>
+                    </select>
+                </div>
+                <div class="form-group"><label for="brand">نوع الشتر أو الألمنيوم</label>
+                    <select id="brand" name="brand"><option value="">اختر النوع</option><option value="شتر عادي">شتر عادي</option><option value="شتر مغلق">شتر مغلق</option><option value="شتر سحاب">شتر سحاب</option><option value="ابواب المنيوم">ابواب المنيوم</option><option value="درايش المنيوم">درايش المنيوم</option><option value="أخرى">أخرى</option></select>
+                </div>
+                <div class="form-group"><label for="message">تفاصيل المشكلة أو الطلب (نوع العطل، الأبعاد، ملاحظات)</label><textarea id="message" name="message" placeholder="مثال: شتر عالق لا يفتح، رائحة احتكاك، تركيب شتر جديد بمقاس 2x3 متر..."></textarea></div>
+                <button type="submit" class="submit-btn">اطلب فني شترات الآن</button>
+            </form>
+        </div>
+        <div class="contact-info">
+            <i class="fas fa-clock"></i> <strong>ساعات العمل:</strong> يومياً من 8 صباحاً حتى 10 مساءً (خدمة طوارئ)
+            <br><br>
+            <i class="fas fa-map-pin"></i> <strong>نغطي جميع مناطق الكويت</strong> | حولي، الفروانية، العاصمة، الجهراء، مبارك الكبير، الأحمدي
+            <br><br>
+            <i class="fas fa-phone-alt"></i> <strong>اتصل الآن للحصول على كشف مجاني واستشارة:</strong> <span style="font-weight:bold;font-size:1.2rem;" onclick="makePhoneCall('55710328')">55710328</span>
+            <br><br>
+            <i class="fas fa-window-maximize"></i> <strong>فني شترات ألمنيوم محترف - تركيب وتصليح جميع أنواع الشترات - ضمان شامل</strong>
+        </div>
+    </section>
+
+    <div class="search-tags">
+        <h3>كلمات بحث شائعة عن فني الشترات والألمنيوم في الكويت</h3>
+        <div class="tags-container">
+            <span class="service-tag">فني شترات</span><span class="service-tag">تصليح شترات</span><span class="service-tag">تركيب شترات الكويت</span>
+            <span class="service-tag">شترات المنيوم</span><span class="service-tag">فني المنيوم شتر</span><span class="service-tag">تركيب ابواب المنيوم</span>
+            <span class="service-tag">تركيب درايش المنيوم</span><span class="service-tag">بيبان المنيوم</span><span class="service-tag">فني شترات باكستاني</span>
+            <span class="service-tag">اصلاح الشترات</span><span class="service-tag">فني شترات 24 ساعة</span>
+        </div>
+    </div>
+
+    <div class="floating-btns">
+        <button class="floating-btn floating-secondary" onclick="makePhoneCall('55710328')">
+            <i class="fas fa-phone-volume"></i> اتصال فوري (كشف مجاني)
+        </button>
+        <button class="floating-btn floating-whatsapp" onclick="trackWhatsAppClick('https://wa.me/96555710328')">
+            <i class="fab fa-whatsapp"></i> واتساب
+        </button>
+    </div>
+
+    <div class="simple-footer">
+        <p>🪟 فني المنيوم شتر باكستاني محترف - تركيب وتصليح جميع انواع شترات - تركيب ابواب المنيوم - تركيب درايش المنيوم - تركيب بيبان المنيوم - خبرة واسعة في أعمال الألمنيوم</p>
+        <div class="footer-phone" onclick="makePhoneCall('55710328')"><i class="fas fa-phone"></i> 55710328</div>
+        <p>خدمة سريعة في جميع مناطق الكويت - ضمان على العمل - فحص مجاني - أسعار تنافسية</p>
+        <p>جميع الحقوق محفوظة © 2026 | فني شترات الكويت - خدمة فنية متكاملة للألمنيوم والشترات</p>
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (typeof gtag_report_conversion === 'function') {
+                gtag_report_conversion();
+            }
+            alert('شكراً لتواصلكم! سيتم الاتصال بكم من قبل فني شترات محترف لتأكيد موعد الخدمة والكشف المجاني.');
+            this.reset();
+        });
+        
+        function makePhoneCall(phoneNumber) {
+            var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+            if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
+                if (cleanNumber.startsWith('965')) {
+                    cleanNumber = '+' + cleanNumber;
+                } else {
+                    cleanNumber = '+965' + cleanNumber;
+                }
+            }
+            var telUrl = 'tel:' + cleanNumber;
+            
+            if (typeof gtag_report_conversion === 'function') {
+                gtag_report_conversion(telUrl);
+            }
+            
+            setTimeout(function() {
+                window.location.href = telUrl;
+            }, 100);
+            return false;
+        }
+        
+        function trackWhatsAppClick(url) {
+            if (typeof gtag_report_conversion === 'function') {
+                gtag_report_conversion(url);
+            }
+            setTimeout(function() {
+                window.open(url, '_blank');
+            }, 100);
+            return false;
+        }
+        
+        // تعزيز دعم اللمس لجميع الشاشات
+        var phoneElements = document.querySelectorAll('[onclick*="makePhoneCall"], .phone-display, .footer-phone, .hero-btn, .package-btn, .floating-btn');
+        phoneElements.forEach(function(el) {
+            el.addEventListener('touchstart', function(e) {
+                if (this.getAttribute('onclick')) {
+                    var onclickAttr = this.getAttribute('onclick');
+                    if (onclickAttr.includes('makePhoneCall')) {
+                        var match = onclickAttr.match(/'([^']+)'/);
+                        if (match && match[1]) {
+                            e.preventDefault();
+                            makePhoneCall(match[1]);
+                            return false;
+                        }
+                    } else if (onclickAttr.includes('trackWhatsAppClick')) {
+                        var matchUrl = onclickAttr.match(/'(https?:\/\/[^']+)'/);
+                        if (matchUrl && matchUrl[1]) {
+                            e.preventDefault();
+                            trackWhatsAppClick(matchUrl[1]);
+                            return false;
+                        }
+                    }
+                }
+            }, { passive: false });
+        });
+    </script>
+</body>
+</html>
